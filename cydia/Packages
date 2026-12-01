@@ -1,16 +1,16 @@
 Package: vn.glass6.tweak
-Version: 1.0.7
+Version: 1.0.10
 Architecture: iphoneos-arm
 Maintainer: Glass 6
-Installed-Size: 4400
+Installed-Size: 4428
 Depends: firmware (>= 6.0), firmware (<< 7.0), mobilesubstrate, preferenceloader
-Filename: debs/vn.glass6.tweak_1.0.7_iphoneos-arm.deb
-Size: 2041290
-MD5sum: ed17140719bd591cdbf31363d804f2a3
-SHA1: 4f5b33cf65a08f5f2f9ee58d93c3745b67d971a5
-SHA256: fbf325534348fc9d3daaf9643ada4387b691113732200073f2d2451cfb08a8e1
+Filename: debs/vn.glass6.tweak_1.0.10_iphoneos-arm.deb
+Size: 2051938
+MD5sum: a99a67b10bcee7d482d235ea4d2478b2
+SHA1: f0dbcc2021ed6d7b1313f60866fa0cc8834a1f00
+SHA256: e757bcb2a5bfa84e3b0825c5eb8154aece8335921f1e44554456e7d0d45d2cb6
 Section: Tweaks
-Description: Giao dien Liquid Glass (kieu iPadOS 26 / iOS 26) cho iOS 6: kinh trong, che do sang / toi, tinh chinh dich vu he thong. Chi chay tren iPad mini 1, iPad 4 va iPhone 5 (iOS 6); may khac khong bi thay doi gi. Can khoi dong lai SpringBoard sau khi cai.
+Description: Giao dien Liquid Glass (kieu iPadOS 26 / iOS 26) cho iOS 6: kinh trong, che do sang / toi, tinh chinh dich vu he thong. Chi chay tren iPad mini 1, iPad 4, iPhone 4S va iPhone 5 (iOS 6); may khac khong bi thay doi gi. Can khoi dong lai SpringBoard sau khi cai.
 Author: Glass 6
 Icon: file:///Library/PreferenceLoader/Preferences/Glass6@2x.png
 Name: Glass 6
