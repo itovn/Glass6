@@ -10,25 +10,25 @@ Architectures: iphoneos-arm
 Components: main
 Description: Glass 6 - Liquid Glass (iOS 26) cho iOS 6 da jailbreak - https://itovn.github.io/Glass6/
 MD5Sum:
- 0cc058b706211d2c8198a13dda45bf0c 2784 Packages
- d9a73cd1dc98c937f4cce7eb5bb68269 824 Packages.gz
- 87986ae1286f73305a113a3cd986139f 1033 Packages.bz2
+ 40f7350d55632224c0a363d09778dc6b 2784 Packages
+ 252e7828fe7d72a63c2e69d3da1be284 831 Packages.gz
+ 9e5af7b22ea0c48bb035e6b7f8af668a 1027 Packages.bz2
 SHA256:
- 6f768c8dd98d5410043b466c9b0e40575a1f8fef2ae21470bf38989953c019d3 2784 Packages
- 9585ede84ff02381fa431b9f999cb4c082b6be219a36d1e49d5ac7b1dc7ec5a0 824 Packages.gz
- ab66f3e87bcd2fbfdec83a52ceee5c5ace54835a9fc8cf8bbb1fddcab276a9bf 1033 Packages.bz2
+ d60991d72ac7ea879e25205c8bab115885dc11286709829c65d14f9039c3de55 2784 Packages
+ 27b9563085b74fdc9dcb5720626226d7b9cd917d19cb489a4bd230f5bec0884e 831 Packages.gz
+ 51d913e13abdee17d1ac3ad9aecde4fc67085d933d41a5284f1254cee68b1f08 1027 Packages.bz2
 
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCAAdFiEEW9PxF+4w01/HbjM6bdzKOAqwrzAFAmsQ/dcACgkQbdzKOAqw
-rzDQogwAieGkGGIVNVPu53uChgWYOn5UKkT5RSzFuUDK1N78rm2s4InTWjFgmR9W
-Z+SOJoXd8+8mqhn775JCbh07wUuZr/u3sQxsvtmtkqNHxgt7ItOxyMiHAietiQfA
-+MkjAafu3Dwos4PM9EjbXN5gCjcmHT7w6qv0gf1v4lttt8eLzeCSm8XZwItnLGbZ
-geU+tV43UuZdHoQRyScmwUjW+HT2vlk4EchA6Tf/E+SKYfpX+wqAWF2gu8yzbgYK
-jUg+RS1N8+bV3T3qYlx0WUgYCBrmVIvi8I+jEm/PKbpF77AaOlK7MfR9gOKFDgxE
-hb2ZV9Ig/DsbMvK1ySLdzj9LKbGrxa1xOMFVEAMdBZHkuVD/hkTNn41WKVx+pU16
-j/lBUgXfgTCsMOL8TaV/3cqqayvKARg/g9f0CU05zDG45kkgnFHvXnMuc18M0fA+
-qy+JJg3amP8aBL7bEHDVdS3cEMKXH/Bk4srqPSzZ+WEm0jxLvA0dwtS+rBw/at3s
-P6BDzHR2
-=Ed2V
+iQGzBAEBCAAdFiEEW9PxF+4w01/HbjM6bdzKOAqwrzAFAmsRSwAACgkQbdzKOAqw
+rzCmRgv/cpau1Qay5NTChNhpzy6e+sRgcaNnUQvmAq3M4ZkLeKn4dpffQACuEXgF
+zts9fitJaaWQjFDVgdT2NO1Ny6xmw37QXerHP/bP3T8QiGrJRewy1ureLBxHKv9W
+SU60edsZyTJeB5sp1nlfnW0MHl5cS9VTYhpNsNR5zicqGkLczG5IQ3EXrr8RrIqF
+GCGNqnF92kN4/1vR5qEWHKu4FUVJoPONHwlSrocmjmpunxcuoeDnEHVCJRWUYDxv
+Oi+5enkeRM3CtgpyTXxrXp4L9uH3T7etfgwxzAnl4UsnVe3x0phfDBaUVDPW6uAL
+/UUJ3Pf9O48MEeUxaZMPYML5YcBJ8kiRkxE/Cv5ld0IJji4IaY0pYqz4sRARrA6a
+POv5eLkRz93ICd0REE9Rz9rguacj7xoRe4QCWdIS3/Tvy5gmJzMbLre8yVVn9xno
+nkHIBizqPOaCrs4GjhjWR+dmrzYNwThtr8M0onpuLQykzLp7HFGh6ViFGOhzylJM
+FsIoG1eM
+=fl8F
 -----END PGP SIGNATURE-----

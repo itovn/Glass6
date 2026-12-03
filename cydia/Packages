@@ -1,23 +1,4 @@
 Package: vn.glass6.tweak
-Version: 1.0.11
-Architecture: iphoneos-arm
-Maintainer: Glass 6
-Installed-Size: 4444
-Depends: firmware (>= 5.1), firmware (<< 7.0), mobilesubstrate, preferenceloader
-Filename: debs/vn.glass6.tweak_1.0.11_iphoneos-arm.deb
-Size: 2067834
-MD5sum: 276f44a615012394889cbfbe74ea4796
-SHA1: 38a619442cdceea12cf1f452ed3ae7623a81fc25
-SHA256: 6e421d8c6017222fdc42c5a85d59d246c0ff87f5f2c9027b995a9960c8903865
-Section: Tweaks
-Description: Giao dien Liquid Glass (kieu iPadOS 26 / iOS 26) cho iOS 6: kinh trong, che do sang / toi, tinh chinh dich vu he thong. Chi chay tren iPad mini 1, iPad 4, iPhone 4S, iPhone 5 (iOS 6) va iPad 3 (iOS 5.1); may khac khong bi thay doi gi. Can khoi dong lai SpringBoard sau khi cai.
-Author: Glass 6
-Icon: file:///Library/PreferenceLoader/Preferences/Glass6@2x.png
-Name: Glass 6
-Depiction: https://itovn.github.io/Glass6/cydia/depiction.html
-Homepage: https://itovn.github.io/Glass6/
-
-Package: vn.glass6.tweak
 Version: 1.0.12
 Architecture: iphoneos-arm
 Maintainer: Glass 6
@@ -47,6 +28,25 @@ Size: 2069446
 MD5sum: e8afcb1a9bd763a41b04e6f18f8d6028
 SHA1: 274e06903550089b01fb158f479bcfaf07e6f109
 SHA256: 3bcfe4ed9d13053c4a75cbcdf09310747ab3d8e57eddf6da1571af6fee84a6df
+Section: Tweaks
+Description: Giao dien Liquid Glass (kieu iPadOS 26 / iOS 26) cho iOS 6: kinh trong, che do sang / toi, tinh chinh dich vu he thong. Chi chay tren iPad mini 1, iPad 4, iPhone 4S, iPhone 5 (iOS 6) va iPad 3 (iOS 5.1); may khac khong bi thay doi gi. Can khoi dong lai SpringBoard sau khi cai.
+Author: Glass 6
+Icon: file:///Library/PreferenceLoader/Preferences/Glass6@2x.png
+Name: Glass 6
+Depiction: https://itovn.github.io/Glass6/cydia/depiction.html
+Homepage: https://itovn.github.io/Glass6/
+
+Package: vn.glass6.tweak
+Version: 1.0.14
+Architecture: iphoneos-arm
+Maintainer: Glass 6
+Installed-Size: 4448
+Depends: firmware (>= 5.1), firmware (<< 7.0), mobilesubstrate, preferenceloader
+Filename: debs/vn.glass6.tweak_1.0.14_iphoneos-arm.deb
+Size: 2070924
+MD5sum: 995a7f85ccaf949b7f620160aa575251
+SHA1: 0c936a7db0ffe07753cf0218d21e281451526f5a
+SHA256: da719714c68ee3ba6382ee6bd5a2f9a1aa50bee1981cd0620e501b0c56c97f81
 Section: Tweaks
 Description: Giao dien Liquid Glass (kieu iPadOS 26 / iOS 26) cho iOS 6: kinh trong, che do sang / toi, tinh chinh dich vu he thong. Chi chay tren iPad mini 1, iPad 4, iPhone 4S, iPhone 5 (iOS 6) va iPad 3 (iOS 5.1); may khac khong bi thay doi gi. Can khoi dong lai SpringBoard sau khi cai.
 Author: Glass 6
