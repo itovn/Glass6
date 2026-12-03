@@ -7,10 +7,10 @@ Architectures: iphoneos-arm
 Components: main
 Description: Glass 6 - Liquid Glass (iOS 26) cho iOS 6 da jailbreak - https://itovn.github.io/Glass6/
 MD5Sum:
- 40f7350d55632224c0a363d09778dc6b 2784 Packages
- 252e7828fe7d72a63c2e69d3da1be284 831 Packages.gz
- 9e5af7b22ea0c48bb035e6b7f8af668a 1027 Packages.bz2
+ cad56ad6b22acea38bc75f506c37c0aa 2784 Packages
+ ad6f5564c03bb85f71d468a0b8f8b619 832 Packages.gz
+ f671cd2c2d216ab3076ab97a5d74ff5e 1027 Packages.bz2
 SHA256:
- d60991d72ac7ea879e25205c8bab115885dc11286709829c65d14f9039c3de55 2784 Packages
- 27b9563085b74fdc9dcb5720626226d7b9cd917d19cb489a4bd230f5bec0884e 831 Packages.gz
- 51d913e13abdee17d1ac3ad9aecde4fc67085d933d41a5284f1254cee68b1f08 1027 Packages.bz2
+ 4853ae0f9ce98731535dd0a1b55c5698ca279d030c06f129870c1a722d722fcd 2784 Packages
+ 8d49a8410e352c6bf7711e8a2ce0d89f2943e952a1b2b3c8e9b60fcbfed4b9f5 832 Packages.gz
+ b5c73a5c268e8366fb2b8a54c2b73c3d6a0fb5ecbde3a6311549094f40726ed5 1027 Packages.bz2
